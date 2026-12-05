@@ -1,0 +1,700 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0b4a9a">
+    <meta name="description" content="Explore DOST scholarships, research grants, weather advisories, innovation programs, attached agencies, and public services.">
+    <title>Department of Science and Technology | Republic of the Philippines</title>
+    <link rel="icon" href="public/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="public/icon-light-32x32.png" sizes="32x32">
+    <link rel="apple-touch-icon" href="public/apple-icon.png">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div id="top">
+      <a class="skip-link" href="#main">Skip to main content</a>
+      <div class="topbar" id="topbar" data-home="true" data-past-hero="false">
+        <div class="govbar">
+          <div class="container govbar-inner">
+            <div class="gov-identity">
+              <a href="https://www.gov.ph" target="_blank" rel="noreferrer">GOVPH</a>
+              <span>Republic of the Philippines</span>
+            </div>
+            <p class="clock"><span>Philippine Standard Time: </span><time id="philippine-time"></time></p>
+          </div>
+        </div>
+        <header class="site-header">
+          <div class="container header-inner">
+            <a class="brand" href="#top" aria-label="Department of Science and Technology home">
+              <img src="public/images/dost-logo.png" alt="">
+              <span class="brand-copy">
+                <span>Republic of the Philippines</span>
+                <span>Department of Science and Technology</span>
+              </span>
+            </a>
+            <nav class="main-nav" aria-label="Main">
+              <ul>
+                <li><a href="#top">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#programs">Programs</a></li>
+                <li><a href="#agencies">Agencies</a></li>
+                <li><a href="#news">News</a></li>
+                <li><a href="#contact">Contact</a></li>
+              </ul>
+            </nav>
+            <a class="hotline-link" href="#contact">Hotlines</a>
+            <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <path d="M4 6h16M4 12h16M4 18h16"></path>
+              </svg>
+            </button>
+          </div>
+          <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">
+            <ul class="container">
+              <li><a href="#top">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#programs">Programs</a></li>
+              <li><a href="#agencies">Agencies</a></li>
+              <li><a href="#news">News</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </nav>
+        </header>
+      </div>
+
+      <main id="main">
+        <section class="hero page-view" id="hero" data-page-view="home" aria-labelledby="hero-title">
+          <div class="container hero-inner">
+            <div class="hero-copy">
+              <p class="eyebrow-pill">Department of Science and Technology</p>
+              <h1 id="hero-title">Science for the People.</h1>
+              <p>Explore DOST scholarships, research grants, weather advisories, and innovation programs built to empower Filipinos and local communities.</p>
+              <div class="hero-actions">
+                <a class="button button-gold" href="#programs">Explore programs</a>
+                <a class="button button-outline" href="#about">About DOST</a>
+              </div>
+            </div>
+            <div class="finder">
+              <label for="service-search">How can DOST help you today?</label>
+              <div class="search-field">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                  <circle cx="11" cy="11" r="7"></circle>
+                  <path d="m20 20-4-4"></path>
+                </svg>
+                <input id="service-search" type="search" placeholder="Search programs and services" autocomplete="off">
+              </div>
+              <ul class="search-results" id="search-results" aria-live="polite"></ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="content-section page-view" id="programs" data-page-view="programs" aria-labelledby="programs-title" hidden>
+          <div class="container programs-layout">
+            <div class="section-heading">
+              <p class="section-eyebrow">Programs &amp; Services</p>
+              <h2 id="programs-title">Serving students, businesses, researchers, and communities</h2>
+              <p>DOST programs turn science into practical help for Filipinos — whether you are applying for a scholarship or upgrading a family business.</p>
+            </div>
+            <ul class="program-grid">
+              <li class="program-card" id="program-scholarships" data-keywords="scholarship student college sei stem allowance exam">
+                <a class="program-card-link" href="https://www.science-scholarships.ph" target="_blank" rel="noopener noreferrer">
+                <div class="program-top">
+                  <span class="program-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5L2 9Z"></path><path d="M6 11v5c3.5 3 8.5 3 12 0v-5M22 9v6"></path></svg>
+                  </span>
+                  <span class="audience">Students</span>
+                </div>
+                <h3>S&amp;T Scholarships</h3>
+                <p class="program-short">DOST-SEI</p>
+                <p class="program-description">Undergraduate and graduate scholarships for talented Filipino students pursuing degrees in science, technology, engineering, and mathematics.</p>
+                <span class="program-learn-more">Learn more <span aria-hidden="true">→</span></span>
+                </a>
+              </li>
+              <li class="program-card" id="program-setup" data-keywords="business msme enterprise equipment setup entrepreneur">
+                <a class="program-card-link" href="https://ncr.dost.gov.ph/small-enterprise-technology-upgrading-program/" target="_blank" rel="noopener noreferrer">
+                <div class="program-top">
+                  <span class="program-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-5h6v5M9 9h.01M15 9h.01"></path></svg>
+                  </span>
+                  <span class="audience">MSMEs</span>
+                </div>
+                <h3>SETUP</h3>
+                <p class="program-short">Small Enterprise Technology Upgrading Program</p>
+                <p class="program-description">Helps micro, small, and medium enterprises adopt better technologies through equipment assistance, training, and consultancy.</p>
+                <span class="program-learn-more">Learn more <span aria-hidden="true">→</span></span>
+                </a>
+              </li>
+              <li class="program-card" id="program-gia" data-keywords="grant research funding r&d proposal university">
+                <a class="program-card-link" href="https://www.dost.gov.ph/13-services/640-application-to-the-grants-in-aid-program.html" target="_blank" rel="noopener noreferrer">
+                <div class="program-top">
+                  <span class="program-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5.5 9.2A2 2 0 0 0 6.2 21h11.6a2 2 0 0 0 1.7-2.8L14 9V3M8 15h8"></path></svg>
+                  </span>
+                  <span class="audience">Researchers</span>
+                </div>
+                <h3>Grants-in-Aid</h3>
+                <p class="program-short">Research funding</p>
+                <p class="program-description">Funds research and development projects of universities, institutions, and researchers that address national priorities.</p>
+                <span class="program-learn-more">Learn more <span aria-hidden="true">→</span></span>
+                </a>
+              </li>
+              <li class="program-card" id="program-balik" data-keywords="balik scientist abroad expert ofw return">
+                <a class="program-card-link" href="https://bsp.dost.gov.ph" target="_blank" rel="noopener noreferrer">
+                <div class="program-top">
+                  <span class="program-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path d="m2 16 20-5-7-3-3-6-2 1 1 6-5 2-3-3-2 1 2 5Z"></path></svg>
+                  </span>
+                  <span class="audience">Scientists abroad</span>
+                </div>
+                <h3>Balik Scientist Program</h3>
+                <p class="program-short">Return of Filipino experts</p>
+                <p class="program-description">Encourages Filipino scientists and technologists abroad to come home and share their expertise with local institutions.</p>
+                <span class="program-learn-more">Learn more <span aria-hidden="true">→</span></span>
+                </a>
+              </li>
+              <li class="program-card" id="program-cest" data-keywords="community livelihood barangay cest rural disaster">
+                <a class="program-card-link" href="https://pia.gov.ph/news/dost-broadens-technology-access-builds-innovation-driven-communities/" target="_blank" rel="noopener noreferrer">
+                <div class="program-top">
+                  <span class="program-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path d="M12 21s-8-4.5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6.5-8 11-8 11Z"></path><path d="M8 12h8M12 8v8"></path></svg>
+                  </span>
+                  <span class="audience">Communities</span>
+                </div>
+                <h3>CEST</h3>
+                <p class="program-short">Community Empowerment thru Science &amp; Technology</p>
+                <p class="program-description">Brings science-based solutions on health, livelihood, education, and disaster resilience to underserved communities.</p>
+                <span class="program-learn-more">Learn more <span aria-hidden="true">→</span></span>
+                </a>
+              </li>
+              <li class="program-card" id="program-testing" data-keywords="laboratory testing calibration water food quality rstl">
+                <a class="program-card-link" href="https://region1.dost.gov.ph/testing-and-calibration/" target="_blank" rel="noopener noreferrer">
+                <div class="program-top">
+                  <span class="program-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5.5 9.2A2 2 0 0 0 6.2 21h11.6a2 2 0 0 0 1.7-2.8L14 9V3M8 15h8"></path><path d="M12 12v.01"></path></svg>
+                  </span>
+                  <span class="audience">Industry &amp; public</span>
+                </div>
+                <h3>Testing &amp; Calibration</h3>
+                <p class="program-short">Regional Standards and Testing Laboratories</p>
+                <p class="program-description">Accredited laboratory services for food, water, materials, and equipment calibration to help products meet quality standards.</p>
+                <span class="program-learn-more">Learn more <span aria-hidden="true">→</span></span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="content-section section-muted page-view" id="about" data-page-view="about" aria-labelledby="about-title" hidden>
+          <div class="container about-grid">
+            <div class="about-copy">
+              <div class="section-heading">
+                <p class="section-eyebrow">About DOST</p>
+                <h2 id="about-title">The premier science agency of the Philippines</h2>
+                <p>The Department of Science and Technology is the executive department responsible for coordinating science and technology projects and formulating policies for the country's S&amp;T development.</p>
+              </div>
+              <dl class="pillars">
+                <div class="pillar">
+                  <dt>Mandate</dt>
+                  <dd>To provide central direction, leadership, and coordination of all scientific and technological activities, and to formulate policies and programs that support national development.</dd>
+                </div>
+                <div class="pillar">
+                  <dt>Vision</dt>
+                  <dd>A science, technology, and innovation community that improves the quality of life of every Filipino and makes the country globally competitive.</dd>
+                </div>
+                <div class="pillar">
+                  <dt>Mission</dt>
+                  <dd>To deliver relevant research, human resource development, and technology services that empower Filipinos and drive inclusive, sustainable growth.</dd>
+                </div>
+              </dl>
+            </div>
+            <div class="history">
+              <h3>Our history</h3>
+              <ol class="timeline">
+                <li>
+                  <p class="timeline-year">1958</p>
+                  <p class="timeline-title">National Science Development Board</p>
+                  <p class="timeline-text">The Science Act of 1958 (RA 2067) creates the NSDB to coordinate science and technology in the country.</p>
+                </li>
+                <li>
+                  <p class="timeline-year">1981</p>
+                  <p class="timeline-title">National Science and Technology Authority</p>
+                  <p class="timeline-text">The NSDB is reorganized into the NSTA, with a broader policy and implementation role.</p>
+                </li>
+                <li>
+                  <p class="timeline-year">1987</p>
+                  <p class="timeline-title">Department of Science and Technology</p>
+                  <p class="timeline-text">Executive Order No. 128 elevates the agency to a full department with Cabinet-level representation.</p>
+                </li>
+                <li>
+                  <p class="timeline-year">Today</p>
+                  <p class="timeline-text">DOST oversees councils, research institutes, and service institutes, with regional offices serving every part of the country.</p>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </section>
+
+        <section class="content-section page-view" id="agencies" data-page-view="agencies" aria-labelledby="agencies-title" hidden>
+          <div class="container agencies-layout">
+            <div class="section-heading">
+              <p class="section-eyebrow">The DOST Family</p>
+              <h2 id="agencies-title">Attached agencies and councils</h2>
+              <p>Specialized institutions under the Department carry out research, deliver public services, and advise the government on science.</p>
+            </div>
+            <div class="agency-tabs" role="tablist" aria-label="Agency groups">
+              <button class="agency-tab" id="tab-service" type="button" role="tab" aria-selected="true" aria-controls="panel-service">S&amp;T Service Institutes <span>6</span></button>
+              <button class="agency-tab" id="tab-rnd" type="button" role="tab" aria-selected="false" aria-controls="panel-rnd" tabindex="-1">Research &amp; Development Institutes <span>7</span></button>
+              <button class="agency-tab" id="tab-councils" type="button" role="tab" aria-selected="false" aria-controls="panel-councils" tabindex="-1">Sectoral Planning Councils <span>3</span></button>
+              <button class="agency-tab" id="tab-advisory" type="button" role="tab" aria-selected="false" aria-controls="panel-advisory" tabindex="-1">Collegial &amp; Advisory Bodies <span>2</span></button>
+            </div>
+            <div class="agency-panels">
+              <div class="agency-panel" id="panel-service" role="tabpanel" aria-labelledby="tab-service">
+                <ul class="agency-grid">
+                  <li class="agency-card agency-card-linked">
+                    <a class="agency-card-link" href="https://www.pagasa.dost.gov.ph/" target="_blank" rel="noopener noreferrer">
+                      <h3>DOST-PAGASA</h3><p class="agency-name">Philippine Atmospheric, Geophysical and Astronomical Services Administration</p><p class="agency-focus">Weather forecasts, typhoon warnings, and climate information</p>
+                      <span class="agency-visit">Visit website <span aria-hidden="true">→</span></span>
+                    </a>
+                  </li>
+                  <li class="agency-card agency-card-linked">
+                    <a class="agency-card-link" href="https://www.phivolcs.dost.gov.ph/" target="_blank" rel="noopener noreferrer">
+                      <h3>DOST-PHIVOLCS</h3><p class="agency-name">Philippine Institute of Volcanology and Seismology</p><p class="agency-focus">Earthquake, volcano, and tsunami monitoring and warnings</p>
+                      <span class="agency-visit">Visit website <span aria-hidden="true">→</span></span>
+                    </a>
+                  </li>
+                  <li class="agency-card agency-card-linked">
+                    <a class="agency-card-link" href="https://www.sei.dost.gov.ph/" target="_blank" rel="noopener noreferrer">
+                      <h3>DOST-SEI</h3><p class="agency-name">Science Education Institute</p><p class="agency-focus">Science scholarships and S&amp;T education programs</p>
+                      <span class="agency-visit">Visit website <span aria-hidden="true">→</span></span>
+                    </a>
+                  </li>
+                  <li class="agency-card agency-card-linked">
+                    <a class="agency-card-link" href="https://stii.dost.gov.ph/" target="_blank" rel="noopener noreferrer">
+                      <h3>DOST-STII</h3><p class="agency-name">Science and Technology Information Institute</p><p class="agency-focus">S&amp;T information, libraries, and public communication</p>
+                      <span class="agency-visit">Visit website <span aria-hidden="true">→</span></span>
+                    </a>
+                  </li>
+                  <li class="agency-card agency-card-linked">
+                    <a class="agency-card-link" href="https://pshs.edu.ph/" target="_blank" rel="noopener noreferrer">
+                      <h3>DOST-PSHSS</h3><p class="agency-name">Philippine Science High School System</p><p class="agency-focus">Specialized secondary education in science and math</p>
+                      <span class="agency-visit">Visit website <span aria-hidden="true">→</span></span>
+                    </a>
+                  </li>
+                  <li class="agency-card agency-card-linked">
+                    <a class="agency-card-link" href="https://www.tapi.dost.gov.ph/" target="_blank" rel="noopener noreferrer">
+                      <h3>DOST-TAPI</h3><p class="agency-name">Technology Application and Promotion Institute</p><p class="agency-focus">Commercialization and protection of Filipino inventions</p>
+                      <span class="agency-visit">Visit website <span aria-hidden="true">→</span></span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+              <div class="agency-panel" id="panel-rnd" role="tabpanel" aria-labelledby="tab-rnd" hidden>
+                <ul class="agency-grid">
+                  <li class="agency-card agency-card-linked">
+                    <a class="agency-card-link" href="https://asti.dost.gov.ph/" target="_blank" rel="noopener noreferrer">
+                      <h3>DOST-ASTI</h3><p class="agency-name">Advanced Science and Technology Institute</p><p class="agency-focus">ICT, electronics, and data science research</p>
+                      <span class="agency-visit">Visit website <span aria-hidden="true">→</span></span>
+                    </a>
+                  </li>
+                  <li class="agency-card agency-card-linked">
+                    <a class="agency-card-link" href="https://www.fnri.dost.gov.ph/" target="_blank" rel="noopener noreferrer">
+                      <h3>DOST-FNRI</h3><p class="agency-name">Food and Nutrition Research Institute</p><p class="agency-focus">Food and nutrition research and national surveys</p>
+                      <span class="agency-visit">Visit website <span aria-hidden="true">→</span></span>
+                    </a>
+                  </li>
+                  <li class="agency-card agency-card-linked agency-card-with-related">
+                    <a class="agency-card-link" href="https://fprdi.dost.gov.ph/" target="_blank" rel="noopener noreferrer">
+                      <h3>DOST-FPRDI</h3><p class="agency-name">Forest Products Research and Development Institute</p><p class="agency-focus">Wood, bamboo, and forest-based product research</p>
+                      <span class="agency-visit">Visit website <span aria-hidden="true">→</span></span>
+                    </a>
+                    <a class="agency-related-link" href="https://elibrary.fprdi.dost.gov.ph/" target="_blank" rel="noopener noreferrer">FPRDI eLibrary <span aria-hidden="true">→</span></a>
+                  </li>
+                  <li class="agency-card agency-card-linked">
+                    <a class="agency-card-link" href="https://itdi.dost.gov.ph/" target="_blank" rel="noopener noreferrer">
+                      <h3>DOST-ITDI</h3><p class="agency-name">Industrial Technology Development Institute</p><p class="agency-focus">Industrial technologies and national metrology</p>
+                      <span class="agency-visit">Visit website <span aria-hidden="true">→</span></span>
+                    </a>
+                  </li>
+                  <li class="agency-card agency-card-linked">
+                    <a class="agency-card-link" href="https://mirdc.dost.gov.ph/" target="_blank" rel="noopener noreferrer">
+                      <h3>DOST-MIRDC</h3><p class="agency-name">Metals Industry Research and Development Center</p><p class="agency-focus">Metals, engineering, and manufacturing support</p>
+                      <span class="agency-visit">Visit website <span aria-hidden="true">→</span></span>
+                    </a>
+                  </li>
+                  <li class="agency-card agency-card-linked">
+                    <a class="agency-card-link" href="https://pnri.dost.gov.ph/" target="_blank" rel="noopener noreferrer">
+                      <h3>DOST-PNRI</h3><p class="agency-name">Philippine Nuclear Research Institute</p><p class="agency-focus">Peaceful uses of nuclear science and radiation safety</p>
+                      <span class="agency-visit">Visit website <span aria-hidden="true">→</span></span>
+                    </a>
+                  </li>
+                  <li class="agency-card agency-card-linked">
+                    <a class="agency-card-link" href="https://ptri.dost.gov.ph/" target="_blank" rel="noopener noreferrer">
+                      <h3>DOST-PTRI</h3><p class="agency-name">Philippine Textile Research Institute</p><p class="agency-focus">Natural fibers and textile innovation</p>
+                      <span class="agency-visit">Visit website <span aria-hidden="true">→</span></span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+              <div class="agency-panel" id="panel-councils" role="tabpanel" aria-labelledby="tab-councils" hidden>
+                <ul class="agency-grid">
+                  <li class="agency-card agency-card-linked">
+                    <a class="agency-card-link" href="https://www.pcaarrd.dost.gov.ph/" target="_blank" rel="noopener noreferrer">
+                      <h3>DOST-PCAARRD</h3><p class="agency-name">Philippine Council for Agriculture, Aquatic and Natural Resources Research and Development</p><p class="agency-focus">Agriculture, fisheries, and natural resources R&amp;D</p>
+                      <span class="agency-visit">Visit website <span aria-hidden="true">→</span></span>
+                    </a>
+                  </li>
+                  <li class="agency-card agency-card-linked">
+                    <a class="agency-card-link" href="https://www.pchrd.dost.gov.ph/" target="_blank" rel="noopener noreferrer">
+                      <h3>DOST-PCHRD</h3><p class="agency-name">Philippine Council for Health Research and Development</p><p class="agency-focus">Health research and development</p>
+                      <span class="agency-visit">Visit website <span aria-hidden="true">→</span></span>
+                    </a>
+                  </li>
+                  <li class="agency-card agency-card-linked">
+                    <a class="agency-card-link" href="https://pcieerd.dost.gov.ph/" target="_blank" rel="noopener noreferrer">
+                      <h3>DOST-PCIEERD</h3><p class="agency-name">Philippine Council for Industry, Energy and Emerging Technology Research and Development</p><p class="agency-focus">Industry, energy, and emerging technology R&amp;D</p>
+                      <span class="agency-visit">Visit website <span aria-hidden="true">→</span></span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+              <div class="agency-panel" id="panel-advisory" role="tabpanel" aria-labelledby="tab-advisory" hidden>
+                <ul class="agency-grid">
+                  <li class="agency-card"><h3>DOST-NAST PHL</h3><p class="agency-name">National Academy of Science and Technology</p><p class="agency-focus">Recognizes outstanding scientists and advises government</p></li>
+                  <li class="agency-card agency-card-linked">
+                    <a class="agency-card-link" href="https://nrcp.dost.gov.ph/" target="_blank" rel="noopener noreferrer">
+                      <h3>DOST-NRCP</h3><p class="agency-name">National Research Council of the Philippines</p><p class="agency-focus">Basic research and a national network of researchers</p>
+                      <span class="agency-visit">Visit website <span aria-hidden="true">→</span></span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="content-section section-muted page-view" id="news" data-page-view="news" aria-labelledby="news-title" hidden>
+          <div class="container programs-layout">
+            <div class="section-heading">
+              <p class="section-eyebrow">News &amp; Announcements</p>
+              <h2 id="news-title">Latest from the Department</h2>
+            </div>
+            <div class="news-grid">
+              <article class="news-featured">
+                <a class="news-image" href="https://www.science-scholarships.ph" target="_blank" rel="noopener noreferrer">
+                  <img src="public/images/news-scholars.png" alt="Students looking at a robotics project at a science exhibit" loading="lazy">
+                </a>
+                <a class="news-copy news-copy-link" href="https://www.science-scholarships.ph" target="_blank" rel="noopener noreferrer">
+                  <p class="news-meta">Scholarships <span>· March 2, 2026</span></p>
+                  <h3>Applications open for the S&amp;T undergraduate scholarship exam</h3>
+                  <p>Graduating senior high school students in STEM and other strands may now apply for the annual scholarship qualifying examination.</p>
+                </a>
+              </article>
+              <div class="news-list">
+                <article class="news-item">
+                  <a class="news-image" href="https://pia.gov.ph/news/dost-expands-real-time-weather-monitoring-in-eastern-visayas/" target="_blank" rel="noopener noreferrer">
+                    <img src="public/images/news-weather.png" alt="Weather radar dome on a green hill under storm clouds" loading="lazy">
+                  </a>
+                  <a class="news-copy news-copy-link" href="https://pia.gov.ph/news/dost-expands-real-time-weather-monitoring-in-eastern-visayas/" target="_blank" rel="noopener noreferrer">
+                    <p class="news-meta">Disaster Resilience <span>· February 24, 2026</span></p>
+                    <h3>New radar station strengthens early warning in Eastern Visayas</h3>
+                    <p>The additional Doppler radar improves rainfall and typhoon monitoring for communities along the Pacific seaboard.</p>
+                  </a>
+                </article>
+                <article class="news-item">
+                  <a class="news-image" href="https://ncr.dost.gov.ph/small-enterprise-technology-upgrading-program/" target="_blank" rel="noopener noreferrer">
+                    <img src="public/images/news-msme.png" alt="Worker operating stainless steel food packaging equipment" loading="lazy">
+                  </a>
+                  <a class="news-copy news-copy-link" href="https://ncr.dost.gov.ph/small-enterprise-technology-upgrading-program/" target="_blank" rel="noopener noreferrer">
+                    <p class="news-meta">MSMEs <span>· February 15, 2026</span></p>
+                    <h3>Local food processors upgrade equipment through SETUP</h3>
+                    <p>Small enterprises in the region report higher output and better product quality after adopting new packaging technology.</p>
+                  </a>
+                </article>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="content-section page-view" id="contact" data-page-view="contact" aria-labelledby="contact-title" hidden>
+          <div class="container contact-grid">
+            <div class="contact-copy">
+              <div class="section-heading">
+                <p class="section-eyebrow">Contact Us</p>
+                <h2 id="contact-title">Public assistance desk</h2>
+                <p>Reach the Department for inquiries about programs, scholarships, and services. Regional and provincial offices can also assist you directly.</p>
+              </div>
+              <ul class="contact-details">
+                <li>
+                  <span class="contact-icon" aria-hidden="true">⌖</span>
+                  <div><p class="contact-label">Main Office</p><p class="contact-value">DOST Compound, General Santos Avenue, Bicutan, Taguig City, Metro Manila</p></div>
+                </li>
+                <li>
+                  <span class="contact-icon" aria-hidden="true">☎</span>
+                  <div><p class="contact-label">Trunk Line</p><p class="contact-value">(02) 8837-2071 to 82</p></div>
+                </li>
+                <li>
+                  <span class="contact-icon" aria-hidden="true">✉</span>
+                  <div><p class="contact-label">Email</p><p class="contact-value"><a href="mailto:publicassistance@dost.gov.ph">publicassistance@dost.gov.ph</a></p></div>
+                </li>
+                <li>
+                  <span class="contact-icon" aria-hidden="true">◷</span>
+                  <div><p class="contact-label">Office Hours</p><p class="contact-value">Monday to Friday, 8:00 AM – 5:00 PM</p></div>
+                </li>
+              </ul>
+              <div class="emergency">
+                <p>In an emergency, call 911.</p>
+                <p>For weather and seismic warnings, follow the official DOST-PAGASA and DOST-PHIVOLCS channels.</p>
+              </div>
+            </div>
+            <div class="faq">
+              <h3>Frequently asked questions</h3>
+              <div class="faq-list">
+                <details>
+                  <summary>Who can apply for a DOST scholarship?</summary>
+                  <p>Filipino students with good academic standing who plan to take a priority S&amp;T course may take the qualifying exam. Requirements and income criteria are announced by DOST-SEI each year.</p>
+                </details>
+                <details>
+                  <summary>How do small businesses avail of SETUP?</summary>
+                  <p>Interested MSMEs may visit or contact the DOST Provincial S&amp;T Office in their area. Staff will assess the business needs and help prepare a project proposal.</p>
+                </details>
+                <details>
+                  <summary>Where can I get official weather and earthquake updates?</summary>
+                  <p>Weather bulletins are issued by DOST-PAGASA, while earthquake and volcano advisories come from DOST-PHIVOLCS. Always rely on their official channels during emergencies.</p>
+                </details>
+                <details>
+                  <summary>Can I request laboratory testing as a private individual?</summary>
+                  <p>Yes. Regional Standards and Testing Laboratories accept samples from individuals and companies. Fees and turnaround times depend on the test requested.</p>
+                </details>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container footer-grid">
+          <div class="footer-about">
+            <a class="brand" href="#top" aria-label="Department of Science and Technology home">
+              <img src="public/images/dost-logo.png" alt="">
+              <span class="brand-copy">
+                <span>Republic of the Philippines</span>
+                <span>Department of Science and Technology</span>
+              </span>
+            </a>
+            <p>All content is in the public domain unless otherwise stated. Science, technology, and innovation for every Filipino.</p>
+          </div>
+          <nav class="footer-nav" aria-label="Footer">
+            <h2>This site</h2>
+            <ul>
+              <li><a href="#top">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#programs">Programs</a></li>
+              <li><a href="#agencies">Agencies</a></li>
+              <li><a href="#news">News</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </nav>
+          <nav class="footer-nav" aria-label="Government links">
+            <h2>Government links</h2>
+            <ul>
+              <li><a href="https://op-proper.gov.ph" target="_blank" rel="noreferrer">Office of the President</a></li>
+              <li><a href="https://legacy.senate.gov.ph" target="_blank" rel="noreferrer">Senate of the Philippines</a></li>
+              <li><a href="https://www.congress.gov.ph" target="_blank" rel="noreferrer">House of Representatives</a></li>
+              <li><a href="https://sc.judiciary.gov.ph" target="_blank" rel="noreferrer">Supreme Court</a></li>
+              <li><a href="https://www.officialgazette.gov.ph" target="_blank" rel="noreferrer">Official Gazette</a></li>
+            </ul>
+          </nav>
+        </div>
+        <div class="footer-bottom">
+          <div class="container footer-bottom-inner">
+            <p>Republic of the Philippines · Department of Science and Technology</p>
+            <p>GROUP 9</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      (function () {
+        const timeElement = document.getElementById("philippine-time");
+        const timeFormatter = new Intl.DateTimeFormat("en-PH", {
+          timeZone: "Asia/Manila",
+          weekday: "long",
+          month: "long",
+          day: "numeric",
+          year: "numeric",
+          hour: "numeric",
+          minute: "2-digit",
+          second: "2-digit"
+        });
+
+        function updateTime() {
+          timeElement.textContent = timeFormatter.format(new Date());
+          timeElement.dateTime = new Date().toISOString();
+        }
+
+        updateTime();
+        window.setInterval(updateTime, 1000);
+
+        const menuButton = document.getElementById("menu-toggle");
+        const mobileNav = document.getElementById("mobile-nav");
+        menuButton.addEventListener("click", function () {
+          const isOpen = menuButton.getAttribute("aria-expanded") === "true";
+          menuButton.setAttribute("aria-expanded", String(!isOpen));
+          menuButton.setAttribute("aria-label", isOpen ? "Open menu" : "Close menu");
+          mobileNav.classList.toggle("is-open", !isOpen);
+        });
+
+        mobileNav.querySelectorAll("a").forEach(function (link) {
+          link.addEventListener("click", function () {
+            menuButton.setAttribute("aria-expanded", "false");
+            menuButton.setAttribute("aria-label", "Open menu");
+            mobileNav.classList.remove("is-open");
+          });
+        });
+
+        const searchInput = document.getElementById("service-search");
+        const resultsList = document.getElementById("search-results");
+        const programCards = Array.from(document.querySelectorAll(".program-card"));
+
+        function renderSearchResults() {
+          const query = searchInput.value.trim().toLowerCase();
+          resultsList.replaceChildren();
+          if (!query) return;
+
+          const matches = programCards.filter(function (card) {
+            const searchableText = (card.textContent + " " + card.dataset.keywords).toLowerCase();
+            return searchableText.includes(query);
+          });
+
+          if (matches.length === 0) {
+            const item = document.createElement("li");
+            item.className = "search-empty";
+            item.append("No matching service. Contact us through the ");
+            const contactLink = document.createElement("a");
+            contactLink.href = "#contact";
+            contactLink.textContent = "public assistance desk";
+            item.append(contactLink, ".");
+            resultsList.append(item);
+            return;
+          }
+
+          matches.forEach(function (card) {
+            const item = document.createElement("li");
+            const link = document.createElement("a");
+            link.href = "#" + card.id;
+            const copy = document.createElement("span");
+            const title = document.createElement("strong");
+            const audience = document.createElement("small");
+            const arrow = document.createElement("span");
+            title.textContent = card.querySelector("h3").textContent;
+            audience.textContent = "For " + card.querySelector(".audience").textContent.toLowerCase();
+            arrow.textContent = "→";
+            arrow.setAttribute("aria-hidden", "true");
+            copy.append(title, audience);
+            link.append(copy, arrow);
+            item.append(link);
+            resultsList.append(item);
+          });
+        }
+
+        searchInput.addEventListener("input", renderSearchResults);
+
+        const agencyTabs = Array.from(document.querySelectorAll('[role="tab"]'));
+        agencyTabs.forEach(function (tab, index) {
+          tab.addEventListener("click", function () {
+            agencyTabs.forEach(function (otherTab) {
+              const selected = otherTab === tab;
+              otherTab.setAttribute("aria-selected", String(selected));
+              otherTab.tabIndex = selected ? 0 : -1;
+              document.getElementById(otherTab.getAttribute("aria-controls")).hidden = !selected;
+            });
+          });
+
+          tab.addEventListener("keydown", function (event) {
+            if (event.key !== "ArrowRight" && event.key !== "ArrowLeft") return;
+            event.preventDefault();
+            const direction = event.key === "ArrowRight" ? 1 : -1;
+            const nextTab = agencyTabs[(index + direction + agencyTabs.length) % agencyTabs.length];
+            nextTab.focus();
+            nextTab.click();
+          });
+        });
+
+        const topbar = document.getElementById("topbar");
+        const hero = document.getElementById("hero");
+        const pageViews = Array.from(document.querySelectorAll("[data-page-view]"));
+        let activePage = "home";
+
+        function getPageFromHash(hash) {
+          if (!hash || hash === "#top") return "home";
+          const target = document.getElementById(hash.slice(1));
+          const view = target && target.closest("[data-page-view]");
+          return view ? view.dataset.pageView : null;
+        }
+
+        function updateTopbar() {
+          topbar.dataset.pastHero = String(activePage !== "home" || hero.getBoundingClientRect().bottom <= 101);
+        }
+
+        function showPage(pageName, hash, updateHistory) {
+          const activeView = pageViews.find((view) => view.dataset.pageView === pageName);
+          if (!activeView) return;
+
+          activePage = pageName;
+          pageViews.forEach((view) => {
+            view.hidden = view !== activeView;
+          });
+          topbar.dataset.home = String(pageName === "home");
+
+          document.querySelectorAll('a[href^="#"]').forEach((link) => {
+            if (getPageFromHash(link.getAttribute("href")) === pageName) {
+              link.setAttribute("aria-current", "page");
+            } else {
+              link.removeAttribute("aria-current");
+            }
+          });
+
+          if (updateHistory && hash && window.location.hash !== hash) {
+            window.history.pushState(null, "", hash);
+          }
+
+          window.scrollTo(0, 0);
+          updateTopbar();
+          const target = hash && hash !== "#top" ? document.getElementById(hash.slice(1)) : null;
+          if (target && target.closest("[data-page-view]") === activeView) {
+            target.scrollIntoView({ block: "start" });
+          }
+
+          menuButton.setAttribute("aria-expanded", "false");
+          menuButton.setAttribute("aria-label", "Open menu");
+          mobileNav.classList.remove("is-open");
+        }
+
+        document.addEventListener("click", function (event) {
+          if (!(event.target instanceof Element)) return;
+          const link = event.target.closest('a[href^="#"]');
+          if (!link) return;
+          const hash = link.getAttribute("href");
+          const pageName = getPageFromHash(hash);
+          if (!pageName) return;
+          event.preventDefault();
+          showPage(pageName, hash, true);
+        });
+
+        function syncPageFromHash() {
+          const hash = window.location.hash;
+          const pageName = getPageFromHash(hash);
+          if (pageName) showPage(pageName, hash, false);
+        }
+
+        window.addEventListener("popstate", syncPageFromHash);
+        window.addEventListener("hashchange", syncPageFromHash);
+        window.addEventListener("scroll", updateTopbar, { passive: true });
+        window.addEventListener("resize", updateTopbar);
+        syncPageFromHash();
+      })();
+    </script>
+  </body>
+</html>
